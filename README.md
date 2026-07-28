@@ -1,0 +1,2 @@
+# AUTODIAL-
+Store apk
